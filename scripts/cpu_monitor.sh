@@ -2,7 +2,7 @@
 
 THRESHOLD=80
 Hostname=$(hostname)
-EMAIL="subin.sasi@akumenbyq.com"
+EMAIL="subin.sasi@akumenbyq.com Manoop.M@akumenbyq.com"
 LOGFILE="/home/subin/Project_server_cpu_monitor/logs/cpu_alert.log"
 CPU_USAGE=$(top -bn1 | grep "Cpu(s)" | awk '{print 100-$8}')
 CPU_INT=$(printf "%.0f" "$CPU_USAGE")
